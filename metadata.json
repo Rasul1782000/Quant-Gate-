@@ -1,0 +1,6 @@
+{
+  "name": "QuantGate — Quantization & Shadow-Test Gate",
+  "description": "End-to-end quantization pipeline, asynchronous shadow-traffic mirroring gateway, automated CI/CD release gate, and observability console for e-commerce attribute and constraint extraction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

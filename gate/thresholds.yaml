@@ -1,0 +1,8 @@
+# Hard promotion policy enforced by QuantGate CI/CD release gate.
+min_negation_f1: 0.96
+min_overall_slot_f1: 0.945
+max_kl_divergence: 0.045
+max_embedding_drift: 0.035
+max_schema_violations: 0
+min_p99_improvement_pct: 20.0
+min_tokens_per_watt_gain_pct: 15.0

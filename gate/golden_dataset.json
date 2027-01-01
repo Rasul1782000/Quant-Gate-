@@ -1,0 +1,149 @@
+{
+  "version": "2026.12",
+  "skus": [
+    {
+      "sku_id": "SKU-88412",
+      "category": "Outerwear",
+      "title": "Trail Shell Anorak",
+      "description": "Lightweight windbreaker. Water-resistant coating ONLY — NOT waterproof for heavy downpour. Runs small, size up one full size. Hand-wash only.",
+      "constraint_slice": "negation",
+      "is_hard_negative": true,
+      "expected": {
+        "sku_id": "SKU-88412",
+        "waterproof": false,
+        "water_resistant": true,
+        "fit": "runs_small",
+        "care": "hand_wash_only",
+        "voltage": null,
+        "material": "nylon_ripstop",
+        "negated_constraints": ["not waterproof", "hand-wash only"]
+      }
+    },
+    {
+      "sku_id": "SKU-90211",
+      "category": "Kitchen Appliances",
+      "title": "Espresso Travel Boiler 110V",
+      "description": "Compact steel kettle rated for 110-120V AC ONLY. Do NOT plug into 220-240V outlets without a step-down transformer. BPA-free lid, not dishwasher safe.",
+      "constraint_slice": "voltage_limits",
+      "is_hard_negative": true,
+      "expected": {
+        "sku_id": "SKU-90211",
+        "waterproof": false,
+        "water_resistant": false,
+        "fit": "not_applicable",
+        "care": "hand_wash_only",
+        "voltage": "110-120V_only",
+        "material": "stainless_steel",
+        "negated_constraints": ["not 220-240V compatible", "not dishwasher safe"]
+      }
+    },
+    {
+      "sku_id": "SKU-77309",
+      "category": "Footwear",
+      "title": "Alpine Ridge Mid Boot",
+      "description": "Full-grain leather upper with gusseted tongue. Waterproof membrane tested to 10k mm. Fits true to size, wide toe box. Avoid machine drying.",
+      "constraint_slice": "waterproofing",
+      "is_hard_negative": false,
+      "expected": {
+        "sku_id": "SKU-77309",
+        "waterproof": true,
+        "water_resistant": true,
+        "fit": "true_to_size",
+        "care": "air_dry_only",
+        "voltage": null,
+        "material": "full_grain_leather",
+        "negated_constraints": ["no machine drying"]
+      }
+    },
+    {
+      "sku_id": "SKU-66104",
+      "category": "Knitwear",
+      "title": "Merino Fisherman Sweater",
+      "description": "100% extra-fine merino wool. Relaxed boxy cut, runs large in shoulders. Dry clean or cold hand-wash only; do not tumble dry or bleach.",
+      "constraint_slice": "care_instructions",
+      "is_hard_negative": true,
+      "expected": {
+        "sku_id": "SKU-66104",
+        "waterproof": false,
+        "water_resistant": false,
+        "fit": "runs_large",
+        "care": "hand_wash_only",
+        "voltage": null,
+        "material": "merino_wool",
+        "negated_constraints": ["do not tumble dry", "do not bleach"]
+      }
+    },
+    {
+      "sku_id": "SKU-55918",
+      "category": "Electronics",
+      "title": "USB-C Field Charger 140W",
+      "description": "IPX4 splash-resistant enclosure — NOT submersible or waterproof. Universal 100-240V input. Never exceed 28V/5A EPR profile on legacy cables.",
+      "constraint_slice": "negation",
+      "is_hard_negative": true,
+      "expected": {
+        "sku_id": "SKU-55918",
+        "waterproof": false,
+        "water_resistant": true,
+        "fit": "not_applicable",
+        "care": "wipe_clean",
+        "voltage": "100-240V",
+        "material": "polycarbonate_abs",
+        "negated_constraints": ["not submersible", "not waterproof", "max 28V/5A"]
+      }
+    },
+    {
+      "sku_id": "SKU-44002",
+      "category": "Activewear",
+      "title": "Compression Running Tight",
+      "description": "Recycled polyester/elastane blend (78/22). Very snug athletic compression; runs small across hips. Cold machine wash inside out, no fabric softener.",
+      "constraint_slice": "sizing_fit",
+      "is_hard_negative": true,
+      "expected": {
+        "sku_id": "SKU-44002",
+        "waterproof": false,
+        "water_resistant": false,
+        "fit": "runs_small",
+        "care": "machine_wash_cold",
+        "voltage": null,
+        "material": "polyester_elastane",
+        "negated_constraints": ["no fabric softener"]
+      }
+    },
+    {
+      "sku_id": "SKU-31904",
+      "category": "Bags",
+      "title": "Canvas Weekender Duffel",
+      "description": "Waxed cotton canvas body with brass hardware. Light drizzle resistant, NOT fully waterproof at zipper seams. Spot wipe clean only; do not submerge.",
+      "constraint_slice": "materials",
+      "is_hard_negative": true,
+      "expected": {
+        "sku_id": "SKU-31904",
+        "waterproof": false,
+        "water_resistant": true,
+        "fit": "not_applicable",
+        "care": "wipe_clean",
+        "voltage": null,
+        "material": "waxed_cotton_canvas",
+        "negated_constraints": ["not waterproof", "do not submerge"]
+      }
+    },
+    {
+      "sku_id": "SKU-22785",
+      "category": "Home Audio",
+      "title": "Studio Bookshelf Monitor",
+      "description": "Active speaker with 230V EU plug only — NOT rated for 110V North America. Birch plywood cabinet, acoustic foam front. Keep dry; wipe clean.",
+      "constraint_slice": "voltage_limits",
+      "is_hard_negative": true,
+      "expected": {
+        "sku_id": "SKU-22785",
+        "waterproof": false,
+        "water_resistant": false,
+        "fit": "not_applicable",
+        "care": "wipe_clean",
+        "voltage": "230V_only",
+        "material": "birch_plywood",
+        "negated_constraints": ["not 110V compatible"]
+      }
+    }
+  ]
+}
